@@ -10,7 +10,7 @@ A responsive, single-page portfolio for Anitha Sura Ganesh, Senior Data Integrat
 | File | Purpose |
 | --- | --- |
 | `index.html` | Complete website: page content, styling, metadata, navigation, and contact links. |
-| `README.md` | Project overview, code guide, local preview, and publishing instructions. |
+| `README.md` | Project documentation. The downloadable résumé is `Anitha_Sura_Ganesh_Resume.pdf` in the repository root. |
 
 There are no JavaScript files, frameworks, package managers, build steps, or third-party runtime dependencies. The website is static HTML and CSS.
 
